@@ -217,6 +217,7 @@ import { convertPreferImmediateReturn } from "./ruleConverters/prefer-immediate-
 import { convertPreferInlineDecorator } from "./ruleConverters/prefer-inline-decorator";
 import { convertPreferObjectSpread } from "./ruleConverters/prefer-object-spread";
 import { convertPreferOnPushComponentChangeDetection } from "./ruleConverters/prefer-on-push-component-change-detection";
+import { convertPreferOrOperatorOverTernary } from "./ruleConverters/prefer-or-operator-over-ternary";
 import { convertPreferOutputReadonly } from "./ruleConverters/prefer-output-readonly";
 import { convertPreferReadonly } from "./ruleConverters/prefer-readonly";
 import { convertPreferSwitch } from "./ruleConverters/prefer-switch";
@@ -566,6 +567,7 @@ export const ruleConverters = new Map([
     ["prefer-inline-decorator", convertPreferInlineDecorator],
     ["prefer-object-spread", convertPreferObjectSpread],
     ["prefer-on-push-component-change-detection", convertPreferOnPushComponentChangeDetection],
+    ["prefer-or-operator-over-ternary", convertPreferOrOperatorOverTernary],
     ["prefer-output-readonly", convertPreferOutputReadonly],
     ["prefer-readonly", convertPreferReadonly],
     ["prefer-switch", convertPreferSwitch],
