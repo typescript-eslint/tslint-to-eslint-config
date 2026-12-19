@@ -42,6 +42,7 @@ import { convertJsxCurlySpacing } from "./ruleConverters/jsx-curly-spacing";
 import { convertJsxEqualsSpacing } from "./ruleConverters/jsx-equals-spacing";
 import { convertJsxKey } from "./ruleConverters/jsx-key";
 import { convertJsxNoBind } from "./ruleConverters/jsx-no-bind";
+import { convertJsxNoBracesForStringAttributes } from "./ruleConverters/jsx-no-braces-for-string-attributes";
 import { convertJsxNoLambda } from "./ruleConverters/jsx-no-lambda";
 import { convertJsxSelfClose } from "./ruleConverters/jsx-self-close";
 import { convertJsxSpaceBeforeTrailingSlash } from "./ruleConverters/jsx-space-before-trailing-slash";
@@ -388,6 +389,7 @@ export const ruleConverters = new Map([
     ["jsx-equals-spacing", convertJsxEqualsSpacing],
     ["jsx-key", convertJsxKey],
     ["jsx-no-bind", convertJsxNoBind],
+    ["jsx-no-braces-for-string-attributes", convertJsxNoBracesForStringAttributes],
     ["jsx-no-lambda", convertJsxNoLambda],
     ["jsx-self-close", convertJsxSelfClose],
     ["jsx-space-before-trailing-slash", convertJsxSpaceBeforeTrailingSlash],
