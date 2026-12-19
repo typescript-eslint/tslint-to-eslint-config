@@ -10,6 +10,7 @@ import { convertBanTsIgnore } from "./ruleConverters/ban-ts-ignore";
 import { convertBanTypes } from "./ruleConverters/ban-types";
 import { convertBinaryExpressionOperandOrder } from "./ruleConverters/binary-expression-operand-order";
 import { convertCallableTypes } from "./ruleConverters/callable-types";
+import { convertCamelCaseLocalFunctions } from "./ruleConverters/camel-case-local-functions";
 import { convertClassMethodNewlines } from "./ruleConverters/class-method-newlines";
 import { convertClassName } from "./ruleConverters/class-name";
 import { convertCognitiveComplexity } from "./ruleConverters/cognitive-complexity";
@@ -355,6 +356,7 @@ export const ruleConverters = new Map([
     ["ban-types", convertBanTypes],
     ["binary-expression-operand-order", convertBinaryExpressionOperandOrder],
     ["callable-types", convertCallableTypes],
+    ["camel-case-local-functions", convertCamelCaseLocalFunctions],
     ["class-method-newlines", convertClassMethodNewlines],
     ["class-name", convertClassName],
     ["cognitive-complexity", convertCognitiveComplexity],
