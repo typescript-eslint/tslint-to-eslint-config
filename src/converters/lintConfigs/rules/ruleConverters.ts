@@ -29,6 +29,7 @@ import { convertEofline } from "./ruleConverters/eofline";
 import { convertFileNameCasing } from "./ruleConverters/file-name-casing";
 import { convertForin } from "./ruleConverters/forin";
 import { convertFunctionConstructor } from "./ruleConverters/function-constructor";
+import { convertIdLength } from "./ruleConverters/id-length";
 import { convertImportBlacklist } from "./ruleConverters/import-blacklist";
 import { convertImportDestructuringSpacing } from "./ruleConverters/import-destructuring-spacing";
 import { convertIncrementDecrement } from "./ruleConverters/increment-decrement";
@@ -50,6 +51,7 @@ import { convertLabelPosition } from "./ruleConverters/label-position";
 import { convertLinebreakStyle } from "./ruleConverters/linebreak-style";
 import { convertMaxClassesPerFile } from "./ruleConverters/max-classes-per-file";
 import { convertMaxFileLineCount } from "./ruleConverters/max-file-line-count";
+import { convertMaxFuncArgs } from "./ruleConverters/max-func-args";
 import { convertMaxFuncBodyLength } from "./ruleConverters/max-func-body-length";
 import { convertMaxLineLength } from "./ruleConverters/max-line-length";
 import { convertMaxSwitchCases } from "./ruleConverters/max-switch-cases";
@@ -375,6 +377,7 @@ export const ruleConverters = new Map([
     ["file-name-casing", convertFileNameCasing],
     ["forin", convertForin],
     ["function-constructor", convertFunctionConstructor],
+    ["id-length", convertIdLength],
     ["import-blacklist", convertImportBlacklist],
     ["import-destructuring-spacing", convertImportDestructuringSpacing],
     ["increment-decrement", convertIncrementDecrement],
@@ -396,6 +399,7 @@ export const ruleConverters = new Map([
     ["linebreak-style", convertLinebreakStyle],
     ["max-classes-per-file", convertMaxClassesPerFile],
     ["max-file-line-count", convertMaxFileLineCount],
+    ["max-func-args", convertMaxFuncArgs],
     ["max-func-body-length", convertMaxFuncBodyLength],
     ["max-line-length", convertMaxLineLength],
     ["max-switch-cases", convertMaxSwitchCases],
